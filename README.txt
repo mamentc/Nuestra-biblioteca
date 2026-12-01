@@ -24,3 +24,5 @@ IMPORTANTE
 
 
 ACTUALIZACIÓN: búsqueda independiente en Google Books, Open Library y BNE SRU (experimental; puede estar bloqueada por CORS). Catálogos portugueses y editoriales mediante enlaces externos. Campos de asignatura, curso e idioma. No se garantiza cobertura de todos los ISBN. Mantiene el almacenamiento local anterior. Sube los archivos de este ZIP a la raíz del repositorio existente.
+
+V3: boton Buscar sinopsis y busqueda alternativa por titulo y autor. Las fuentes externas pueden no devolver descripciones.
