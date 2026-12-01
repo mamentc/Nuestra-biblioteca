@@ -21,3 +21,6 @@ IMPORTANTE
 - El escáner necesita HTTPS y permiso de cámara del navegador. La compatibilidad depende del dispositivo y navegador.
 - La importación XLSX carga una biblioteca JavaScript desde CDN, por lo que requiere conexión a internet.
 - No se incluyen resúmenes generados por IA ni servicios de pago.
+
+
+ACTUALIZACIÓN: búsqueda independiente en Google Books, Open Library y BNE SRU (experimental; puede estar bloqueada por CORS). Catálogos portugueses y editoriales mediante enlaces externos. Campos de asignatura, curso e idioma. No se garantiza cobertura de todos los ISBN. Mantiene el almacenamiento local anterior. Sube los archivos de este ZIP a la raíz del repositorio existente.
