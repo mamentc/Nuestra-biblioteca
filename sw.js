@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nuestra-biblioteca-shell-v7';
+const CACHE_NAME = 'nuestra-biblioteca-shell-v9';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
@@ -17,5 +17,5 @@ self.addEventListener('fetch', event => {
       caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
     }
     return response;
-  }).catch(() => caches.match(request).then(cached => cached || (request.mode === 'navigate' ? caches.match('./index.html') : Response.error()))));
+  }).catch(() => caches.open(CACHE_NAME).then(cache => cache.match(request).then(cached => cached || (request.mode === 'navigate' ? cache.match('./index.html') : Response.error())))));
 });
